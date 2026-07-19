@@ -72,15 +72,5 @@ Usage      : 42%
   PID USER     COMMAND          %MEM
  3412 user     chrome            8.4
  1102 root     dockerd           4.1
-...
 
-========== FAILED LOGIN ATTEMPTS ==========
-```
-
-## 📝 Script Notice & Syntax Fix
-Note that line 9 of the current script has a minor syntax typo:
-* **Current:** `awk '{print $8'}`
-* **Fixed:** `awk '{print $8}'` *(missing closing curly brace inside the quote)*
-
-Ensure this adjustment is made in your local script file for error-free execution.
 
