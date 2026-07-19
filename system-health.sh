@@ -5,7 +5,7 @@ echo "checking system health"
 echo "=============================="
 
 
-  cpuIdle=$(top -bn1 | grep "Cpu(s)" | awk '{print $8'}| cut -d'%' -f1)
+  cpuIdle=$(top -bn1 | grep "Cpu(s)" | awk '{print $8}'| cut -d'%' -f1)
   cpu_usage=$(awk "BEGIN {print 100 - $cpuIdle}")
   echo "The idle cpu percentage is $cpuIdle"
   echo "The cpu usage percentage is $cpu_usage"
